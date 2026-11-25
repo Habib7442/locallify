@@ -11,6 +11,20 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     qualities: [70, 75],
   },
+  // Client proposals are shared by direct link only: keep them out of
+  // search even if a link leaks (the pages also set a robots meta tag).
+  async headers() {
+    return [
+      {
+        source: '/pitches/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+      {
+        source: '/pitches',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+    ];
+  },
   async redirects() {
     return [
       {

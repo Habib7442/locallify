@@ -21,6 +21,7 @@
 - [x] Services capability cards overlay: Overwrote blank mock card placeholders with detailed inline SVGs representing Database schemas, metric charts, device frames, Search performance graphs, and workflow triggers.
 - [x] Hybrid Contact Flow: Created `/contact` and `/api/contact` using client/server honeypot validation, rate limiting, and an inline `@calcom/embed-react` booking widget.
 
+- [x] Client pitches (25 Nov 2026): `/pitches` and `/pitches/[slug]`, all content in `content/pitches/` (one file per pitch, registered in `index.ts`), components in `components/pitches/`. Noindex via meta + `X-Robots-Tag` header, not in nav or sitemap. Demo screenshots go in `public/pitches/<slug>/`.
 - [x] Site audit fixes (27 Sep 2026) — see `project_docs/Locallify audit tasks.md` for per-item status, the Sanity edits to make by hand, and the open `TODO(owner)` list.
 
 ## Next Up

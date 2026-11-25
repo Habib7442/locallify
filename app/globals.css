@@ -169,3 +169,30 @@
 .scrollbar-hide::-webkit-scrollbar {
   display: none !important;               /* Chrome / Safari / WebKit */
 }
+
+/* ─── Pitch pages (/pitches) ─────────────────────────────────
+   Entrance + ambient motion. The global prefers-reduced-motion
+   rule above collapses these to their end state. */
+@keyframes pitch-rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.pitch-rise {
+  animation: pitch-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pitch-ring {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50%      { opacity: 1;    transform: scale(1.03); }
+}
+.pitch-ring {
+  animation: pitch-ring 6s ease-in-out infinite;
+}
+
+@keyframes pitch-bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(3px); }
+}
+.pitch-bob {
+  animation: pitch-bob 1.8s ease-in-out infinite;
+}
