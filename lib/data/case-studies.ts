@@ -44,7 +44,7 @@ export const fallbackProjects: Project[] = [
     ],
     results: [
       { title: 'Launch of First Premium Portal', description: 'Established a gorgeous, accessible, and fast bilingual online homepage that represents the clinic\'s premium care.' },
-      { title: 'Local Search Dominance', description: 'Achieved #1 local Google maps ranking and search results for core local queries through clean structured schema mapping.' },
+      { title: 'Local Search Dominance', description: 'Achieved a top 3 local Google Maps ranking and search results for core local queries through clean structured schema mapping.' },
       { title: '100% PageSpeed & Accessibility', description: 'Maintained 100/100 scores in Accessibility, SEO, and Best Practices with a sub-1.0s Largest Contentful Paint.' },
       { title: 'Streamlined Booking', description: 'Successfully automated appointment slot requests, drastically reducing the front desk manual workload.' }
     ],
