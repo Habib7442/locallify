@@ -428,8 +428,8 @@ export default function ContactPage() {
                       </button>
                       <p className="text-xs text-text-muted">
                         Or reach us directly at{" "}
-                        <a href="mailto:hello@locallifyagency.com" className="text-accent-primary hover:underline">
-                          hello@locallifyagency.com
+                        <a href="mailto:locallify87@gmail.com" className="text-accent-primary hover:underline">
+                          locallify87@gmail.com
                         </a>
                       </p>
                     </div>
@@ -482,8 +482,8 @@ export default function ContactPage() {
                   {/* Skip option */}
                   <p className="mt-6 text-xs text-text-muted text-center">
                     Prefer async?{" "}
-                    <a href="mailto:hello@locallifyagency.com" className="text-accent-primary hover:underline">
-                      Email us at hello@locallifyagency.com
+                    <a href="mailto:locallify87@gmail.com" className="text-accent-primary hover:underline">
+                      Email us at locallify87@gmail.com
                     </a>{" "}
                     and we&apos;ll reply within 24 hours.
                   </p>

@@ -15,7 +15,7 @@ export default function IndustryHeader({ slug }: { slug: string }) {
             <Image src="/locallify_dark.svg" alt="Locallify" width={140} height={40} className="h-7 w-auto" />
           </Link>
           <Link href="/" className="hidden text-xs text-text-muted hover:text-text-primary sm:inline">
-            ← locallifyagency.com
+            ← www.locallify.in
           </Link>
         </div>
         {/* Phones use the sticky bottom bar instead, so this shows from md up. */}

@@ -57,7 +57,7 @@ export default function ShippingPolicy() {
             <section className="space-y-8 pt-12 border-t border-border-subtle">
               <h2 className="font-display italic text-4xl text-text-primary">Questions?</h2>
               <p className="text-text-secondary leading-relaxed text-lg max-w-xl">
-                If you have questions regarding project delivery milestones, please contact your project manager or email our support desk at <span className="text-accent-primary font-medium">hello@locallifyagency.com</span>.
+                If you have questions regarding project delivery milestones, please contact your project manager or email our support desk at <span className="text-accent-primary font-medium">locallify87@gmail.com</span>.
               </p>
             </section>
           </div>

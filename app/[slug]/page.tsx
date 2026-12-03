@@ -89,7 +89,7 @@ export default async function BusinessProfilePage({ params }: PageProps) {
         </h1>
         <p className="text-zinc-400 max-w-md text-lg mb-8 leading-relaxed">
           {!business.is_active
-            ? "This business is currently inactive. Contact them directly or visit locallifyagency.com"
+            ? "This business is currently inactive. Contact them directly or visit www.locallify.in"
             : "This business profile is currently undergoing verification by the Locallify team."}
         </p>
         <Link href="/">

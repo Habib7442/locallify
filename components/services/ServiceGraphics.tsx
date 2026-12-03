@@ -164,7 +164,7 @@ export function SEOGraphic() {
       </div>
       <div className="flex items-center justify-between gap-4 mt-1">
         <div className="flex-1 bg-accent-secondary/10 border border-accent-secondary/25 rounded-xl px-3 py-2 text-[9px] text-accent-secondary">
-          ✦ Featured in AI Overview · locallifyagency.com
+          ✦ Featured in AI Overview · www.locallify.in
         </div>
         <span className="text-[8px] text-text-muted/50 uppercase tracking-widest shrink-0">*Illustrative data</span>
       </div>

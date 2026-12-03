@@ -23,7 +23,7 @@ export default function FinalCTA() {
               Start a project
               <ArrowRight className="h-4 w-4" />
             </Link>
-            <a href="mailto:hello@locallifyagency.com" className="btn-ghost gap-2">
+            <a href="mailto:locallify87@gmail.com" className="btn-ghost gap-2">
               Email the brief
               <Mail className="h-4 w-4" />
             </a>

@@ -4,7 +4,7 @@
  * Google Business Profile — see locallify-seo-geo-fix-brief.md.
  */
 
-export const SITE_URL = "https://www.locallifyagency.com";
+export const SITE_URL = "https://www.locallify.in";
 export const SITE_NAME = "Locallify";
 export const LEGAL_NAME = "Locallify Agency";
 
@@ -21,7 +21,7 @@ export const LEGAL_NAME = "Locallify Agency";
 export const GSTIN = process.env.NEXT_PUBLIC_GST_NUMBER?.trim() || "";
 
 export const CONTACT = {
-  email: "hello@locallifyagency.com",
+  email: "locallify87@gmail.com",
   phone: "+916000163450",
   phoneDisplay: "+91 60001 63450",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "916000163450",

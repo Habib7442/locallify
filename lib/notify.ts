@@ -2,7 +2,7 @@
  * Emails the team when a lead or review comes in. Uses Resend's HTTP API
  * directly (no SDK dependency). Does nothing unless both env vars are set:
  *   RESEND_API_KEY      — from resend.com (sending domain must be verified)
- *   LEAD_NOTIFY_EMAIL   — where notifications go, e.g. hello@locallifyagency.com
+ *   LEAD_NOTIFY_EMAIL   — where notifications go, e.g. locallify87@gmail.com
  * Optional: LEAD_NOTIFY_FROM (defaults to Resend's onboarding sender).
  * Never throws: a failed email must not fail the visitor's submission —
  * the record is already saved in Sanity and visible in the admin panel.
