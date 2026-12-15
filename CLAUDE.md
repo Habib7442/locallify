@@ -1,6 +1,6 @@
 # CLAUDE.md — Locallify's Million-Dollar Website Strategy & SEO Playbook
 
-**For:** Claude / Claude Code and any AI assistant generating content, copy, or SEO work for locallify.in.
+**For:** Claude / Claude Code and any AI assistant generating content, copy, or SEO work for www.locallifyagency.com.
 **Read order:** PRD.md → AGENTS.md → this file.
 **Last updated:** May 2026
 **Version:** 1.0

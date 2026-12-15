@@ -4,7 +4,7 @@
  * Google Business Profile — see locallify-seo-geo-fix-brief.md.
  */
 
-export const SITE_URL = "https://www.locallify.in";
+export const SITE_URL = "https://www.locallifyagency.com";
 export const SITE_NAME = "Locallify";
 export const LEGAL_NAME = "Locallify Agency";
 

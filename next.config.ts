@@ -43,25 +43,25 @@ const nextConfig: NextConfig = {
         destination: '/blog',
         permanent: true,
       })),
-      // Domain consolidation: bare locallify.in and the retired
-      // locallifyagency.com (+ www) all 301 to the single canonical host,
-      // https://www.locallify.in, path-preserving.
+      // Domain consolidation: locallify.in (+ www) and bare
+      // locallifyagency.com all redirect to the single canonical host,
+      // https://www.locallifyagency.com, path-preserving.
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'locallify.in' }],
-        destination: 'https://www.locallify.in/:path*',
+        destination: 'https://www.locallifyagency.com/:path*',
         permanent: true,
       },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'locallifyagency.com' }],
-        destination: 'https://www.locallify.in/:path*',
+        destination: 'https://www.locallifyagency.com/:path*',
         permanent: true,
       },
       {
         source: '/:path*',
-        has: [{ type: 'host', value: 'www.locallifyagency.com' }],
-        destination: 'https://www.locallify.in/:path*',
+        has: [{ type: 'host', value: 'www.locallify.in' }],
+        destination: 'https://www.locallifyagency.com/:path*',
         permanent: true,
       },
     ];

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Refund Policy | Locallify",
     description: "Review Locallify's Refund Policy. Understand our project milestone terms, retainer cancellations, and service conditions.",
-    url: "https://www.locallify.in/refund-policy",
+    url: "https://www.locallifyagency.com/refund-policy",
   },
 };
 
