@@ -21,7 +21,7 @@ export const LEGAL_NAME = "Locallify Agency";
 export const GSTIN = process.env.NEXT_PUBLIC_GST_NUMBER?.trim() || "";
 
 export const CONTACT = {
-  email: "locallify87@gmail.com",
+  email: "hello@locallifyagency.com",
   phone: "+916000163450",
   phoneDisplay: "+91 60001 63450",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "916000163450",
